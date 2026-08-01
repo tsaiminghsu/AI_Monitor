@@ -1,0 +1,5 @@
+{
+  "_comment": "OpenCode Go dashboard credentials, opencode-bar compatible. Fill both fields, or run: python ai_quota.1m.py --init  (which writes opencode-go.json for you and verifies it). workspaceId comes from https://opencode.ai/workspace/<wrk_ID>/go ; authCookie is the value of the 'auth' cookie for opencode.ai (DevTools -> Application -> Cookies). The cookie is a session credential: keep this file private and re-run --init when it expires.",
+  "workspaceId": "wrk_YOUR_WORKSPACE_ID",
+  "authCookie": "YOUR-AUTH-COOKIE"
+}

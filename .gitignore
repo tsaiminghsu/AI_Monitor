@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Contains a live OpenCode session cookie - never commit
+opencode-go.json
+
+# Generated at runtime by ai_quota.1m.py; not source
+ai_quota_status.inc
